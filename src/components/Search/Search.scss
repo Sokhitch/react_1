@@ -1,0 +1,11 @@
+.header-form {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  &__input {
+    outline: 0;
+    font-size: 30px;
+    font-weight: 200;
+    width: 80%;
+  }
+}
